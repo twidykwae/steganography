@@ -18,7 +18,7 @@ Author
 ============
 |                 |                 |
 |:----------------|:----------------|
-| Name            | <!--  XXX ----> |
+| Name            | <!--  Twidy Kwae ----> |
 | Additional Help | <!-- if any --> |
 
 
@@ -33,7 +33,7 @@ Due dates:
 
 |                 |                 |
 |:----------------|:----------------|
-| Milestone 1     | <!--  date ---> |
-| Milestone 2     | <!--  date ---> |
-| Milestone 3     | <!--  date ---> |
-| Milestone 4     | <!--  date ---> |
+| Milestone 1     | <!--  Sept 21 ---> |
+| Milestone 2     | <!--  Sept 23 ---> |
+| Milestone 3     | <!--  Sept 24 ---> |
+| Milestone 4     | <!--  Sept 28 ---> |
